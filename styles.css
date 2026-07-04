@@ -1,1 +1,78 @@
-/*  your css code here. If applicable */
+body {
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #ffffff;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  font-size: 36px;
+  font-family: cursive, sans-serif;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+.input-group input {
+  padding: 8px;
+  font-size: 18px;
+  border: 2px solid #000;
+  border-radius: 4px;
+  margin-left: 10px;
+  width: 200px;
+}
+
+#submit {
+  font-size: 18px;
+  padding: 10px 40px;
+  background-color: #fff;
+  border: 2px solid #000;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.message {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 0;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cell {
+  background-color: #ffb6c1; /* Pink cells */
+  border: 2px solid #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cell.won {
+  background-color: #800080; /* Purple highlighting for winning cells */
+  color: #fff;
+}
+
+.hidden {
+  display: none;
+}
